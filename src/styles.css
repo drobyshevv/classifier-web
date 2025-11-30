@@ -1,0 +1,54 @@
+:root{
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#0f172a;
+  --primary:#2563eb;
+}
+
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:var(--accent);}
+
+.header{padding:28px 20px 0; text-align:center}
+.header h1{margin:0; font-size:28px}
+.subtitle{margin:6px 0 0; color:var(--muted)}
+
+.container{max-width:980px; margin:20px auto; padding:20px}
+
+.controls{display:flex; gap:16px; align-items:end; flex-wrap:wrap; margin-bottom:12px}
+.control-left{flex:1; min-width:220px}
+.control-right{display:flex; gap:10px; align-items:center}
+.label{display:block; font-size:13px; color:var(--muted); margin-bottom:6px}
+.input, .select{width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e6e9ef; background:#fff; font-size:14px}
+.select{width:120px}
+.btn{padding:10px 14px; background:var(--primary); color:#fff; border-radius:8px; border:0; cursor:pointer}
+.btn[disabled]{opacity:0.6; cursor:default}
+
+.meta{display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; color:var(--muted)}
+.error{color:#b91c1c}
+
+.results .hint{color:var(--muted); padding:12px 0}
+
+.list{display:flex; flex-direction:column; gap:12px}
+
+/* card */
+.card{display:flex; justify-content:space-between; gap:12px; padding:16px; background:var(--card); border-radius:12px; box-shadow:0 1px 0 rgba(15,23,42,0.04); border:1px solid rgba(15,23,42,0.04)}
+.card-left{flex:1}
+.card-title{margin:0 0 6px; font-size:16px}
+.card-meta{font-size:13px; color:var(--muted)}
+.card-abstract{margin-top:10px; font-size:14px; color:#111827; max-height:84px; overflow:hidden}
+.card-abstract.open{max-height:2000px}
+.card-actions{display:flex; align-items:center; gap:10px; margin-top:10px}
+.link{background:none; border:0; color:var(--primary); cursor:pointer; font-size:14px}
+.score{color:var(--muted); margin-left:auto; font-size:13px}
+
+.card-right{width:96px; text-align:right; color:var(--muted); font-size:13px}
+.docid{margin-top:6px; font-family:monospace; color:#111827; font-size:13px; word-break:break-all}
+
+/* responsive */
+@media (max-width:720px){
+  .controls{flex-direction:column; align-items:stretch}
+  .control-right{justify-content:space-between}
+  .card{flex-direction:column}
+  .card-right{text-align:left}
+}
